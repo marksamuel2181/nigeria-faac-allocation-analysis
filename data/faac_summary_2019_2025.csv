@@ -1,0 +1,7 @@
+metric,unit,2019,2025,change_percent,source_or_method
+Total FAAC allocation (nominal),NGN trillion,7.04,22.44,218.8,"NBS 2019 net series; OAGF 2025 monthly reports"
+CBN official FX rate (annual average),NGN per USD,306.42,1517.09,395.1,CBN exchange-rate statistics
+Parallel market FX rate (annual average),NGN per USD,360.02,1547.00,329.7,Market/BDC records
+USD-equivalent FAAC value (official rate),USD billion,22.98,14.79,-35.6,FAAC NGN divided by CBN official FX rate
+Value of NGN 700000 (official rate),USD,2284,461,-79.8,Micro benchmark
+Naira cost of USD 1400 (official rate),NGN,428988,2123926,395.1,Micro benchmark
